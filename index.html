@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f1">
+  <meta name="description" content="Kenali Muhammad Salman Al Ghazali (Aza), mahasiswa Bisnis Digital Universitas Kuningan.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhammad Salman Al Ghazali — Portofolio Bisnis Digital">
+  <meta property="og:description" content="Portofolio Aza, mahasiswa Bisnis Digital Universitas Kuningan.">
+  <meta property="og:image" content="assets/foto-profil.jpg">
+  <meta property="og:image:alt" content="Foto Muhammad Salman Al Ghazali">
+  <title>Muhammad Salman Al Ghazali — Portofolio Bisnis Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Fondasi visual — terinspirasi dari referensi, dengan identitas Aza */
+    :root {
+      color-scheme: light;
+      --paper:#f5f4f1; --surface:#fffefa; --ink:#252421; --muted:#6d6a66;
+      --line:#e6e2dc; --accent:#7256a8; --accent-deep:#594184;
+      --accent-soft:#eee8f6; --warm:#a56843; --warm-soft:#f4e8df;
+      --shadow:0 18px 50px rgba(48,41,36,.08);
+      --font-body:"DM Sans",sans-serif; --font-display:"Manrope",sans-serif; --content:1120px;
+    }
+    :root[data-theme="dark"] {
+      color-scheme:dark; --paper:#19191d; --surface:#222228; --ink:#f4f0ea;
+      --muted:#b7b0aa; --line:#39363e; --accent:#c4a9ee; --accent-deep:#ddcafa;
+      --accent-soft:#342b40; --warm:#e4ad85; --warm-soft:#392b25;
+      --shadow:0 18px 50px rgba(0,0,0,.22);
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);line-height:1.65;transition:background .25s,color .25s}
+    a{color:inherit} a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:6px}
+    img{display:block;max-width:100%}.wrap{width:min(var(--content),calc(100% - 48px));margin-inline:auto}
+    .skip-link{position:absolute;z-index:20;top:10px;left:10px;transform:translateY(-160%);padding:10px 14px;border-radius:8px;background:var(--ink);color:var(--surface)}
+    .skip-link:focus{transform:translateY(0)}
+    /* Navigasi */
+    .site-header{position:sticky;z-index:10;top:0;border-bottom:1px solid color-mix(in srgb,var(--line) 75%,transparent);background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(14px)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-family:var(--font-display);font-size:.95rem;font-weight:800;letter-spacing:-.04em;text-decoration:none;white-space:nowrap}
+    .brand span{color:var(--accent)}.nav-right,.nav-links{display:flex;align-items:center}.nav-right{gap:26px}.nav-links{gap:23px}
+    .nav-links a{color:var(--muted);font-size:.83rem;font-weight:600;text-decoration:none}.nav-links a:hover{color:var(--accent)}
+    .theme-toggle{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;font:inherit}
+    /* Hero */
+    .hero{min-height:630px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:55px;padding-block:82px 94px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent-deep);font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .eyebrow:before{width:22px;height:1px;background:currentColor;content:""}
+    h1,h2,h3,p{margin-top:0}
+    .hero h1{max-width:630px;margin:18px 0 16px;font-family:var(--font-display);font-size:clamp(2.65rem,6vw,5.2rem);font-weight:700;letter-spacing:-.075em;line-height:1.04}
+    .hero h1 span{background:linear-gradient(105deg,var(--accent) 4%,#c66fa1 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-lead{max-width:555px;margin-bottom:28px;color:var(--muted);font-size:clamp(1rem,1.8vw,1.14rem)}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:10px 19px;margin-bottom:32px;color:var(--muted);font-size:.86rem}
+    .hero-meta span{display:inline-flex;align-items:center;gap:7px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .button{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 19px;border:1px solid var(--ink);border-radius:7px;background:var(--ink);color:var(--surface);font-size:.88rem;font-weight:700;text-decoration:none;transition:transform .2s,box-shadow .2s}
+    .button:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.button.secondary{background:transparent;color:var(--ink)}
+    .button.secondary:hover{border-color:var(--accent);color:var(--accent-deep)}
+    .hero-visual{position:relative;display:grid;min-height:410px;place-items:center;isolation:isolate}
+    .hero-visual:before{position:absolute;z-index:-1;width:min(390px,92%);aspect-ratio:1;border:1px solid color-mix(in srgb,var(--warm) 42%,transparent);border-radius:50%;content:""}
+    .hero-visual:after{position:absolute;z-index:-1;width:min(330px,80%);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,var(--warm-soft),var(--accent-soft));content:""}
+    .portrait{position:relative;width:clamp(230px,27vw,310px);aspect-ratio:1;overflow:hidden;border:7px solid var(--surface);border-radius:50%;background:var(--warm-soft);box-shadow:var(--shadow)}
+    .portrait img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+    .portrait-fallback{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(145deg,var(--warm-soft),var(--accent-soft));color:var(--accent-deep);font:800 4rem var(--font-display)}
+    .portrait img:not([hidden])+.portrait-fallback{display:none}
+    .photo-note{position:absolute;right:2%;bottom:8%;padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:var(--shadow);color:var(--muted);font-size:.77rem;font-weight:600}
+    .photo-note strong{display:block;color:var(--ink);font-size:.86rem}
+    /* Bagian konten */
+    .section{padding-block:82px;border-top:1px solid var(--line)}.section-heading{max-width:650px;margin-bottom:38px}
+    .section-heading h2{margin:10px 0 12px;font:800 clamp(1.9rem,4vw,2.8rem)/1.15 var(--font-display);letter-spacing:-.06em}
+    .section-heading p{margin-bottom:0;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px}.about-copy{max-width:650px;color:var(--muted);font-size:1.02rem}
+    .about-note{align-self:start;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+    .about-note strong{display:block;margin-bottom:5px;font-family:var(--font-display)}.about-note p{margin:0;color:var(--muted);font-size:.9rem}
+    .education-card,.experience-card,.project-card{border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+    .education-card{display:flex;align-items:flex-start;justify-content:space-between;gap:25px;padding:27px 29px}
+    .education-card h3,.experience-card h3,.project-card h3{margin-bottom:5px;font:700 1.08rem var(--font-display)}
+    .education-card p,.experience-card p{margin-bottom:0;color:var(--muted);font-size:.9rem}
+    .grade{flex:0 0 auto;padding:7px 12px;border-radius:99px;background:var(--warm-soft);color:var(--warm);font-size:.82rem;font-weight:700}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .skill-card{min-height:180px;padding:23px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+    .skill-mark{width:34px;height:34px;display:grid;place-items:center;margin-bottom:19px;border-radius:10px;background:var(--accent-soft);color:var(--accent-deep);font:800 .83rem var(--font-display)}
+    .skill-card h3{margin-bottom:12px;font:700 1rem var(--font-display)}
+    .tags{display:flex;flex-wrap:wrap;gap:7px}.tag{padding:5px 9px;border:1px solid var(--line);border-radius:99px;color:var(--muted);font-size:.76rem;line-height:1.4}
+    .tag em{color:var(--accent-deep);font-style:normal;font-weight:700}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project-card{min-height:220px;padding:25px}
+    .project-index{display:inline-block;margin-bottom:23px;color:var(--accent-deep);font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .project-card h3{font-size:1.2rem}.project-card p{max-width:420px;margin:0;color:var(--muted);font-size:.9rem}
+    .experience-card{display:flex;align-items:center;gap:20px;padding:25px 28px}
+    .experience-icon{width:46px;height:46px;flex:0 0 auto;display:grid;place-items:center;border-radius:50%;background:var(--warm-soft);color:var(--warm);font-size:1.15rem}
+    .learning{display:flex;align-items:center;gap:15px;padding:21px 24px;border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line));border-radius:12px;background:var(--accent-soft)}
+    .sparkle{color:var(--accent-deep);font-size:1.25rem}.learning p{margin:0;color:var(--ink);font-size:.93rem}
+    /* Kontak dan footer */
+    .contact-section{padding-bottom:76px}.contact-panel{display:grid;grid-template-columns:1fr auto;align-items:center;gap:35px;padding:clamp(26px,5vw,48px);border-radius:16px;background:var(--ink);color:var(--surface)}
+    .contact-panel .eyebrow{color:#d3b9f4}.contact-panel h2{margin:12px 0 8px;font:800 clamp(1.8rem,4vw,2.8rem)/1.15 var(--font-display);letter-spacing:-.06em}
+    .contact-panel p{margin:0;color:color-mix(in srgb,var(--surface) 72%,transparent)}
+    .contact-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px}
+    .contact-links a{min-height:42px;display:inline-flex;align-items:center;padding:0 13px;border:1px solid color-mix(in srgb,var(--surface) 35%,transparent);border-radius:7px;color:var(--surface);font-size:.81rem;font-weight:600;text-decoration:none}
+    .contact-links a:hover{background:var(--surface);color:var(--ink)}
+    .footer{display:flex;justify-content:space-between;gap:16px;padding-block:22px 30px;border-top:1px solid var(--line);color:var(--muted);font-size:.78rem}
+    .footer p{margin:0}.placeholder{color:var(--accent-deep);font-weight:700}
+    .reveal{animation:rise-in .7s both}@keyframes rise-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+    @media(max-width:850px){.nav-links{gap:14px}.nav-links a{font-size:.76rem}.nav-right{gap:16px}.hero{min-height:560px;gap:24px}.hero-visual{min-height:340px}.about-grid{gap:25px}.skill-grid{grid-template-columns:repeat(2,1fr)}.contact-panel{grid-template-columns:1fr;gap:25px}.contact-links{justify-content:flex-start}}
+    @media(max-width:620px){html{scroll-padding-top:70px}.wrap{width:min(100% - 36px,var(--content))}.nav{min-height:64px}.brand{font-size:.8rem}.nav-right{min-width:0;flex:1;justify-content:flex-end;gap:10px}.nav-links{min-width:0;max-width:calc(100vw - 200px);flex:1;gap:13px;overflow-x:auto;scrollbar-width:none}.nav-links::-webkit-scrollbar{display:none}.nav-links a{flex:0 0 auto;font-size:.72rem}.theme-toggle{width:36px;height:36px;flex:0 0 auto}.hero{min-height:auto;grid-template-columns:1fr;gap:18px;padding-block:55px 64px}.hero h1{max-width:480px;font-size:clamp(2.8rem,13vw,4.1rem)}.hero-lead{max-width:450px}.hero-visual{min-height:300px;margin-top:4px}.portrait{width:min(250px,67vw)}.hero-visual:before{width:min(320px,88%)}.hero-visual:after{width:min(270px,75%)}.photo-note{right:0;bottom:5%}.section{padding-block:62px}.section-heading{margin-bottom:27px}.about-grid,.skill-grid,.project-grid{grid-template-columns:1fr}.about-grid{gap:22px}.skill-card{min-height:auto}.skill-mark{margin-bottom:13px}.education-card{padding:22px}.experience-card{align-items:flex-start;padding:22px}.contact-section{padding-bottom:56px}.contact-panel{padding:27px 22px}.contact-links{gap:8px}.contact-links a{font-size:.77rem}.footer{flex-direction:column;padding-bottom:24px}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda">Muhammad Salman Al Ghazali<span>.</span></a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#tentang">Tentang</a><a href="#keahlian">Keahlian</a><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Aktifkan tema gelap" aria-pressed="false" title="Ganti tema"><span aria-hidden="true">☾</span></button>
+      </div>
+    </nav>
+  </header>
+  <main id="konten">
+    <!-- Hero dan foto profil -->
+    <section class="hero wrap" id="beranda" aria-labelledby="hero-title">
+      <div class="reveal">
+        <span class="eyebrow">Halo, saya Aza</span>
+        <h1>Bisnis digital,<br><span>dengan rasa ingin tahu.</span></h1>
+        <p class="hero-lead">Mahasiswa Bisnis Digital yang sedang mengembangkan wawasan tentang bisnis, teknologi, dan peluang di era digital.</p>
+        <div class="hero-meta">
+          <span><span aria-hidden="true">⌖</span> Kuningan, Jawa Barat</span>
+          <span><span aria-hidden="true">✳</span> Mahasiswa semester 3</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="#kontak">Mari terhubung <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#tentang">Kenali saya</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="portrait">
+          <img src="assets/foto-profil.jpg" alt="Foto Muhammad Salman Al Ghazali" onerror="this.hidden=true">
+          <span class="portrait-fallback" aria-hidden="true">MS</span>
+        </div>
+        <div class="photo-note"><strong>Aza</strong>Mahasiswa Bisnis Digital</div>
+      </div>
+    </section>
+
+    <!-- Tentang saya -->
+    <section class="section" id="tentang" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-heading"><span class="eyebrow">Sedikit tentang saya</span><h2 id="about-title">Belajar bisnis, bertumbuh bersama pengalaman.</h2></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Saya Muhammad Salman Al Ghazali, biasa disapa Aza, mahasiswa semester 3 Program Studi Bisnis Digital di Universitas Kuningan. Saya tertarik memahami perkembangan dunia bisnis dan bagaimana teknologi dapat mendukung aktivitas serta peluang usaha.</p>
+            <p>Saat ini saya terus memperluas wawasan melalui perkuliahan, latihan, dan eksplorasi berbagai hal baru. Saya ingin mengembangkan kemampuan yang relevan dengan kebutuhan bisnis digital dan terbuka untuk belajar serta berkolaborasi.</p>
+          </div>
+          <aside class="about-note"><strong>Ruang untuk terus bertumbuh</strong><p>Saya percaya rasa ingin tahu, konsistensi belajar, dan kemauan mencoba adalah bagian penting dari proses pengembangan diri.</p></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pendidikan -->
+    <section class="section" id="pendidikan" aria-labelledby="education-title">
+      <div class="wrap">
+        <div class="section-heading"><span class="eyebrow">Pendidikan</span><h2 id="education-title">Sedang membangun fondasi.</h2></div>
+        <article class="education-card">
+          <div><h3>Universitas Kuningan</h3><p>Bisnis Digital · Angkatan 2025 · 2025–sekarang</p></div>
+          <span class="grade">IPK 3,5</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Keahlian: lengkapi hanya dengan kemampuan yang benar-benar dikuasai -->
+    <section class="section" id="keahlian" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-heading"><span class="eyebrow">Keahlian</span><h2 id="skills-title">Hal yang saya bawa ke meja.</h2><p>Ruang untuk menampilkan kemampuan dan alat kerja yang sedang terus dikembangkan.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="skill-mark" aria-hidden="true">01</span><h3>Hard skill</h3><div class="tags"><span class="tag placeholder">ISI DI SINI — kemampuan dan level</span></div></article>
+          <article class="skill-card"><span class="skill-mark" aria-hidden="true">02</span><h3>Soft skill</h3><div class="tags"><span class="tag placeholder">ISI DI SINI — kemampuan personal</span></div></article>
+          <article class="skill-card"><span class="skill-mark" aria-hidden="true">03</span><h3>Tools &amp; teknologi</h3><div class="tags"><span class="tag placeholder">ISI DI SINI — tools yang dikuasai</span></div></article>
+          <article class="skill-card"><span class="skill-mark" aria-hidden="true">04</span><h3>Bahasa</h3><div class="tags"><span class="tag placeholder">ISI DI SINI — bahasa dan level</span></div></article>
+          <article class="skill-card"><span class="skill-mark" aria-hidden="true">05</span><h3>Sedang dipelajari</h3><div class="tags"><span class="tag">Bisnis digital</span><span class="tag">Teknologi</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek -->
+    <section class="section" id="proyek" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading"><span class="eyebrow">Pilihan karya</span><h2 id="projects-title">Proyek yang ingin saya bagikan.</h2><p>Tambahkan karya perkuliahan, proyek mandiri, atau kolaborasi yang relevan.</p></div>
+        <div class="project-grid">
+          <article class="project-card"><span class="project-index">Proyek 01 · ISI DI SINI</span><h3>Judul proyek pertama</h3><p>Tambahkan ringkasan, peran, tools yang digunakan, hasil, dan tautan proyek.</p></article>
+          <article class="project-card"><span class="project-index">Proyek 02 · ISI DI SINI</span><h3>Judul proyek kedua</h3><p>Tambahkan ringkasan, peran, tools yang digunakan, hasil, dan tautan proyek.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengalaman -->
+    <section class="section" id="pengalaman" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-heading"><span class="eyebrow">Pengalaman</span><h2 id="experience-title">Belajar memimpin dan bekerja bersama.</h2></div>
+        <article class="experience-card"><div class="experience-icon" aria-hidden="true">✳</div><div><h3 class="placeholder">ISI DI SINI — organisasi / kepanitiaan / pengalaman</h3><p>Tambahkan posisi, nama organisasi, periode, serta tanggung jawab atau pencapaian. Hapus bagian ini jika belum ada pengalaman yang ingin ditampilkan.</p></div></article>
+      </div>
+    </section>
+
+    <!-- Hal yang sedang dipelajari -->
+    <section class="section" aria-labelledby="learning-title">
+      <div class="wrap">
+        <div class="section-heading"><span class="eyebrow">Proses bertumbuh</span><h2 id="learning-title">Sedang saya pelajari.</h2></div>
+        <div class="learning"><span class="sparkle" aria-hidden="true">✦</span><p><span class="placeholder">ISI DI SINI</span> — tuliskan topik atau kemampuan yang sedang Anda pelajari.</p></div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section contact-section" id="kontak">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div><span class="eyebrow">Terbuka untuk terhubung</span><h2>Punya ide untuk dibicarakan?</h2><p>Sapa saya lewat kanal yang paling nyaman buat Anda.</p></div>
+          <div class="contact-links"><a href="mailto:ISI_EMAIL_ANDA">Email</a><a href="#" aria-label="Tambahkan tautan WhatsApp Anda">WhatsApp · ISI DI SINI</a><a href="#" aria-label="Tambahkan tautan GitHub Anda">GitHub · ISI DI SINI</a><a href="#" aria-label="Tambahkan tautan Instagram Anda">Instagram · ISI DI SINI</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap"><p>© <span id="year"></span> Muhammad Salman Al Ghazali</p><p>Dibuat dengan rasa ingin tahu di Kuningan.</p></footer>
+  <script>
+    // Toggle tema terang/gelap dan tahun otomatis.
+    const toggle = document.querySelector('.theme-toggle');
+    toggle.addEventListener('click', () => {
+      const dark = document.documentElement.dataset.theme !== 'dark';
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      toggle.setAttribute('aria-pressed', String(dark));
+      toggle.setAttribute('aria-label', dark ? 'Aktifkan tema terang' : 'Aktifkan tema gelap');
+      toggle.querySelector('span').textContent = dark ? '☀' : '☾';
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
